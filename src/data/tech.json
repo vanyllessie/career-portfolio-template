@@ -1,103 +1,69 @@
 {
   "categories": [
     {
-      "title": "Frontend (Expert)",
+      "title": "AI Engineering & GenAI",
       "skills": [
-        {
-          "name": "Angular",
-          "level": 3,
-          "icon": "skill-icons:angular-dark"
-        },
-        {
-          "name": "TypeScript",
-          "level": 3,
-          "icon": "skill-icons:typescript"
-        },
-        {
-          "name": "RxJS",
-          "level": 3,
-          "icon": "skill-icons:typescript"
-        },
-        {
-          "name": "NgRx",
-          "level": 3,
-          "icon": "skill-icons:redux"
-        },
-        {
-          "name": "Vue.js",
-          "level": 2,
-          "icon": "skill-icons:vuejs-dark"
-        }
+        { "name": "LLM & SLM Integration", "level": 3, "icon": "mdi:brain" },
+        { "name": "LangGraph Agents", "level": 3, "icon": "mdi:robot-outline" },
+        { "name": "Anthropic / OpenAI SDK", "level": 3, "icon": "vscode-icons:file-type-claude" },
+        { "name": "Instructor / Pydantic", "level": 3, "icon": "mdi:text-box-search" },
+        { "name": "RAG Optimization", "level": 2, "icon": "mdi:database-search" },
+        { "name": "Prompt Engineering", "level": 3, "icon": "mdi:creation" },
+        { "name": "Human-in-the-Loop", "level": 3, "icon": "mdi:account-check" }
+      ]
+    },
+    {
+      "title": "Backend & Orchestration",
+      "skills": [
+        { "name": "Python", "level": 3, "icon": "skill-icons:python-dark" },
+        { "name": "FastAPI", "level": 3, "icon": "skill-icons:fastapi" },
+        { "name": "Node.js", "level": 2, "icon": "skill-icons:nodejs-dark" },
+        { "name": "NestJS", "level": 2, "icon": "skill-icons:nestjs-dark" },
+        { "name": "PostgreSQL", "level": 3, "icon": "skill-icons:postgresql-dark" },
+        { "name": "Redis", "level": 3, "icon": "skill-icons:redis-dark" },
+        { "name": "RabbitMQ", "level": 2, "icon": "skill-icons:rabbitmq-dark" },
+        { "name": "AWS", "level": 2, "icon": "skill-icons:aws-dark" }
+      ]
+    },
+    {
+      "title": "Frontend & Architecture",
+      "skills": [
+        { "name": "Angular", "level": 3, "icon": "skill-icons:angular-dark" },
+        { "name": "TypeScript", "level": 3, "icon": "skill-icons:typescript" },
+        { "name": "RxJS", "level": 3, "icon": "skill-icons:reactivex-dark" },
+        { "name": "NgRx / Redux", "level": 3, "icon": "skill-icons:redux" },
+        { "name": "React / Next.js", "level": 2, "icon": "skill-icons:react-dark" },
+        { "name": "Vue.js", "level": 2, "icon": "skill-icons:vuejs-dark" },
+        { "name": "Micro-frontends", "level": 3, "icon": "mdi:sitemap" }
+      ]
+    },
+    {
+      "title": "SDLC & DevOps",
+      "skills": [
+        { "name": "GitHub Actions", "level": 3, "icon": "skill-icons:githubactions-dark" },
+        { "name": "GitLab CI", "level": 3, "icon": "skill-icons:gitlab-dark" },
+        { "name": "Docker", "level": 2, "icon": "skill-icons:docker" },
+        { "name": "Storybook", "level": 3, "icon": "vscode-icons:file-type-storybook" },
+        { "name": "OpenAPI / Swagger", "level": 3, "icon": "vscode-icons:file-type-swagger" }
       ]
     },
     {
       "title": "Mobile Development",
       "skills": [
-        {
-          "name": "Flutter",
-          "level": 2,
-          "icon": "skill-icons:flutter-dark"
-        },
-        {
-          "name": "Dart",
-          "level": 2,
-          "icon": "skill-icons:dart-dark"
-        },
-        {
-          "name": "Firebase",
-          "level": 3,
-          "icon": "skill-icons:typescript"
-        }
+        { "name": "Flutter", "level": 2, "icon": "skill-icons:flutter-dark" },
+        { "name": "Dart", "level": 2, "icon": "skill-icons:dart-dark" },
+        { "name": "Firebase", "level": 2, "icon": "vscode-icons:file-type-firebase" }
       ]
     },
     {
-      "title": "Architecture & Tools",
+      "title": "Product & Leadership",
       "skills": [
-        {
-          "name": "AWS",
-          "level": 2,
-          "icon": "skill-icons:aws-dark"
-        },
-        {
-          "name": "Docker",
-          "level": 2,
-          "icon": "skill-icons:docker"
-        },
-        {
-          "name": "GitLab",
-          "level": 3,
-          "icon": "skill-icons:gitlab-dark"
-        },
-        {
-          "name": "Storybook",
-          "level": 3,
-          "icon": "skill-icons:typescript"
-        }
-      ]
-    },
-    {
-      "title": "Product & Strategy",
-      "skills": [
-        {
-          "name": "Agile",
-          "level": 3,
-          "icon": "skill-icons:pnpm-dark"
-        },
-        {
-          "name": "PostgreSQL",
-          "level": 2,
-          "icon": "skill-icons:postgresql-dark"
-        },
-        {
-          "name": "Python",
-          "level": 2,
-          "icon": "skill-icons:python-dark"
-        },
-        {
-          "name": "Node",
-          "level": 2,
-          "icon": "skill-icons:nodejs-dark"
-        }
+        { "name": "Technical Product Management", "level": 3, "icon": "mdi:lightbulb-on" },
+        { "name": "Data Product Ownership", "level": 3, "icon": "mdi:chart-line" },
+        { "name": "AI / Data Strategy", "level": 3, "icon": "mdi:target" },
+        { "name": "Feasibility & ROI Analysis", "level": 3, "icon": "mdi:scale-balance" },
+        { "name": "Agile / Scrum", "level": 3, "icon": "mdi:account-group" },
+        { "name": "Figma", "level": 2, "icon": "skill-icons:figma-dark" }
       ]
     }
   ]

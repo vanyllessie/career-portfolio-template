@@ -1,8 +1,8 @@
 {
   "name": "Geovanni Lessie",
   "photoUrl": "GL.svg",
-  "introHtml": "I build scalable systems, high-performance frontend architectures and digital products for the modern web.",
-  "intro": "I build scalable systems, high-performance frontend architectures and digital products for the modern web.",
+  "introHtml": "AI Engineer & Technical Product Manager. I design and ship production-grade AI systems (LLM/SLM integrations, agent orchestration and Human-in-the-Loop workflows) on top of 11+ years of scalable software architecture, always aligning technical feasibility with business ROI.",
+  "intro": "AI Engineer & Technical Product Manager. I design and ship production-grade AI systems (LLM/SLM integrations, agent orchestration and Human-in-the-Loop workflows) on top of 11+ years of scalable software architecture, always aligning technical feasibility with business ROI.",
   "webpageTitle": "Geovanni Lessie",
   "resumeUrl": "https://drive.google.com/file/d/1gK6ovwZfJB32DxAgq9A8qcarP_eaVyYB/view?usp=sharing",
   "socials": [
@@ -13,7 +13,7 @@
     },
     {
       "name": "Email",
-      "url": "geovanni.lessie@certeroestudio.com",
+      "url": "mailto:geovanni.lessie@gmail.com",
       "icon": "mdi:email"
     },
     {

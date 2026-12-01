@@ -1,7 +1,133 @@
 [
   {
+    "title": "AR Cash OS: AI-Powered Receivables",
+    "description": "Designed and led from scratch the architecture of Ezcala's AR Cash OS, a B2B SaaS platform that automates accounts receivable and cash-flow management. The product combines a conversational AI agent, resilient ERP and email integrations, and strict multi-tenant security, built as a pragmatic modular monolith to accelerate time-to-market without over-engineering.",
+    "images": [
+      "placeholder.jpeg"
+    ],
+    "tech": [
+      "Python 3.12",
+      "FastAPI",
+      "Anthropic SDK",
+      "Next.js 15",
+      "React 19",
+      "PostgreSQL 16",
+      "Celery / Redis",
+      "Oracle NetSuite"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "link": "/projects/ar-cash-os",
+    "slug": "ar-cash-os",
+    "milestones": [
+      {
+        "period": "Pragmatic Modular Architecture",
+        "role": "Technical Product Architect",
+        "company": "Ezcala",
+        "description": "I designed the platform as a pragmatic modular monolith (FastAPI, Python 3.12, Next.js 15, React 19, PostgreSQL 16) instead of premature microservices, keeping clear module boundaries while shipping fast. Background work runs on Celery/Redis with isolated queues (core, writeback, ingest, ai) so that slow AI calls or ERP write-backs never starve critical flows. Development follows a Spec-Driven, contract-first methodology: Pydantic V2 models define the OpenAPI contract, and the frontend SDK is generated automatically with Orval, eliminating drift between backend and frontend.",
+        "skills": [
+          "Modular Monolith",
+          "FastAPI",
+          "Celery Queues",
+          "Spec-Driven Development",
+          "OpenAPI / Orval"
+        ]
+      },
+      {
+        "period": "EVA: AI Agent with Privacy Guardrails",
+        "role": "Senior AI Engineer",
+        "company": "Ezcala",
+        "description": "I built EVA, the conversational and email-analysis AI engine, on the Anthropic SDK using a native tool-use loop. Before any content reaches the model, an in-memory sanitization and tokenization pipeline (Regex + TokenMap) masks sensitive data such as tax IDs (RFC, NIT), bank accounts (CLABE) and phone numbers. Generated outputs go through factual verification of amounts, and every customer-facing action passes a mandatory Human-in-the-Loop approval, making the agent useful for collections teams without compromising trust or compliance.",
+        "skills": [
+          "Anthropic SDK",
+          "Tool Use",
+          "PII Tokenization",
+          "Human-in-the-Loop",
+          "AI Guardrails"
+        ]
+      },
+      {
+        "period": "Resilient Integrations & Multi-Tenant Security",
+        "role": "Technical Product Architect",
+        "company": "Ezcala",
+        "description": "I implemented fault-tolerant bidirectional sync with Oracle NetSuite and real-time Gmail webhooks via Pub/Sub, protected by SHA-256 idempotency keys, Redis-backed circuit breakers with full-jitter retries and anti-corruption layers. Tenant data is isolated at the database level with PostgreSQL Row-Level Security (FORCE RLS), complemented by immutable audit logs, Google OIDC / JWT authentication and semantic role-based permissions (Admin, AR Manager, Collector). An event-driven notification engine surfaces collection events, payment promises and system alerts in real time.",
+        "skills": [
+          "Oracle NetSuite",
+          "Gmail Pub/Sub",
+          "Circuit Breakers",
+          "PostgreSQL RLS",
+          "RBAC"
+        ]
+      }
+    ],
+    "category": "AI Engineering"
+  },
+  {
+    "title": "AI Credit & Purchase-Order Extraction",
+    "description": "Production AI extraction systems for financial operations at CERTERO: an express-credit engine that structures client data from unstructured documents, and a RAG-based purchase-order pipeline feeding NetSuite. A Human-in-the-Loop architecture keeps more than 97% of requests fully autonomous while routing low-confidence cases to human review.",
+    "images": [
+      "placeholder.jpeg"
+    ],
+    "tech": [
+      "Python",
+      "FastAPI",
+      "OpenAI",
+      "Pydantic",
+      "RabbitMQ",
+      "Redis",
+      "Salesforce",
+      "NetSuite"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "link": "/projects/ai-credit-extraction",
+    "slug": "ai-credit-extraction",
+    "milestones": [
+      {
+        "period": "Express Credit AI Extraction",
+        "role": "Senior AI & Fullstack Engineer",
+        "company": "CERTERO Estudio",
+        "description": "I co-designed and implemented the processing engine that extracts financial data from unstructured client documents. OpenAI models are wrapped with strict Pydantic validation so that every extracted field is typed and verified before it is persisted. The structured data is synchronized with Salesforce and transactional databases through RabbitMQ message queues and FastAPI services, turning a manual credit intake process into an automated pipeline.",
+        "skills": [
+          "OpenAI",
+          "Pydantic",
+          "FastAPI",
+          "RabbitMQ",
+          "Salesforce"
+        ]
+      },
+      {
+        "period": "RAG Pipeline Stabilization",
+        "role": "Senior AI & Fullstack Engineer",
+        "company": "CERTERO Estudio",
+        "description": "I refactored a RAG-based purchase-order extraction pipeline whose output feeds NetSuite and suffered from critical consistency issues. The fix combined a distributed request manager on Redis with robust handling of transaction identifiers, ensuring that each purchase order is processed exactly once and that ERP records remain consistent even under concurrent load.",
+        "skills": [
+          "RAG",
+          "Redis",
+          "NetSuite",
+          "Distributed Systems"
+        ]
+      },
+      {
+        "period": "Human-in-the-Loop Architecture",
+        "role": "Senior AI & Fullstack Engineer",
+        "company": "CERTERO Estudio",
+        "description": "I designed the exception and manual-approval flow for transactions with low confidence or failed LLM validations. The result: more than 97% of requests are processed fully autonomously and safely, while the remaining <3% are routed to an administrative control panel built with Angular and NestJS, where operators can review, correct and approve them.",
+        "skills": [
+          "Human-in-the-Loop",
+          "Angular",
+          "NestJS",
+          "LLM Validation"
+        ]
+      }
+    ],
+    "category": "AI Engineering"
+  },
+  {
     "title": "B2B Enterprise Scaling Engine",
-    "description": "Architected the structural pivot from a B2C model to a robust B2B Enterprise platform. This strategic evolution involved re-engineering core state management and security layers to support complex corporate hierarchies, resulting in a product capable of serving massive financial institutions with thousands of internal users.",
+    "description": "Architected the structural pivot from a B2C model to a robust B2B Enterprise platform for a regulated US financial-planning SaaS. Beyond re-engineering state management and security layers to support complex corporate hierarchies, I designed the AI pipeline that analyzes complex estate documents through multi-agent orchestration and finance-tuned Small Language Models.",
     "images": [
       "projects/fp4.png",
       "projects/fp1.png",
@@ -9,12 +135,14 @@
       "projects/fp3.png"
     ],
     "tech": [
+      "LangGraph",
+      "SLMs",
+      "Instructor / Pydantic",
+      "FastAPI",
+      "Redis",
       "Angular 20",
       "NgRx",
-      "Storybook",
-      "Unit Testing",
-      "CI/CD Automation",
-      "Micro-frontends"
+      "Storybook"
     ],
     "platforms": [
       "web"
@@ -22,6 +150,19 @@
     "link": "/projects/b2b-enterprise",
     "slug": "b2b-enterprise",
     "milestones": [
+      {
+        "period": "AI Financial Recommendation Engine",
+        "role": "Senior AI & Fullstack Engineer",
+        "company": "FpAlpha Inc.",
+        "description": "I designed and built the AI pipeline for the platform's financial recommendations. A LangGraph multi-agent orchestration automates the analysis of complex estate documents (assets, credit, insurance, wills) using Small Language Models optimized for finance. I led the integration of Instructor and Pydantic to guarantee deterministic, typed conversion of unstructured user files into structured schemas consumed by the core analytics engine and FastAPI services, and designed the Redis caching and state-persistence strategy that significantly reduced inference response times.",
+        "skills": [
+          "LangGraph",
+          "SLMs",
+          "Instructor / Pydantic",
+          "FastAPI",
+          "Redis"
+        ]
+      },
       {
         "period": "Strategic Pivot: B2C to B2B Hierarchy",
         "role": "Lead Frontend Architect",
@@ -153,7 +294,7 @@
         "period": "Conceptualization: Psychology Meets Tech",
         "role": "Product Founder & Architect",
         "company": "Personal Research Project",
-        "description": "I initiated this project to bridge the gap between cognitive psychology and digital learning[cite: 40]. The strategic core was to design an experience that respects mental load and focuses on deep processing[cite: 40]. I mapped out user flows based on linguistic structures and information retention theories, ensuring that every technical decision—from the choice of Flutter for a seamless UI to the backend architecture—served a specific pedagogical purpose. This phase was about defining a product that doesn't just display text, but actively facilitates learning through intentional design.",
+        "description": "I initiated this project to bridge the gap between cognitive psychology and digital learning. The strategic core was to design an experience that respects mental load and focuses on deep processing. I mapped out user flows based on linguistic structures and information retention theories, ensuring that every technical decision—from the choice of Flutter for a seamless UI to the backend architecture—served a specific pedagogical purpose. This phase was about defining a product that doesn't just display text, but actively facilitates learning through intentional design.",
         "skills": [
           "Cognitive Psychology",
           "Product Strategy",
@@ -166,7 +307,7 @@
         "period": "AI-Augmented Content Engine",
         "role": "Lead Developer",
         "company": "Personal Research Project",
-        "description": "I strategically integrated Generative AI (LLMs) not as a gimmick, but as a core utility for automated content prototyping and personalization[cite: 41, 38]. By implementing prompt engineering and serverless functions, I created a system that can summarize, simplify, and generate retention-focused exercises in real-time. This decision allowed for a 'lean' content strategy where the AI acts as an invisible tutor, adapting the material to the user's reading level[cite: 41]. The focus was on optimizing development velocity using AI tools to build unit tests and documentation, allowing me to maintain high code quality as a solo developer.",
+        "description": "I strategically integrated Generative AI (LLMs) not as a gimmick, but as a core utility for automated content prototyping and personalization. By implementing prompt engineering and serverless functions, I created a system that can summarize, simplify, and generate retention-focused exercises in real-time. This decision allowed for a 'lean' content strategy where the AI acts as an invisible tutor, adapting the material to the user's reading level. The focus was on optimizing development velocity using AI tools to build unit tests and documentation, allowing me to maintain high code quality as a solo developer.",
         "skills": [
           "Generative AI",
           "Prompt Engineering",
@@ -179,7 +320,7 @@
         "period": "Gamification & Interaction Design",
         "role": "Full-stack Developer",
         "company": "Personal Research Project",
-        "description": "To increase user engagement without compromising the serious goal of reading efficiency, I implemented a gamified ecosystem using Rive for high-performance animations[cite: 42]. I made the strategic choice to use an 'ads-for-lives' monetization model restricted only to game levels, keeping the core 'Practice' utility direct and friction-free. This balanced approach ensures that the educational value remains the priority. The architecture uses Firebase for real-time lead collection and user progress tracking, creating a data-informed feedback loop that allows for continuous refinement of the learning algorithm based on actual user behavior.",
+        "description": "To increase user engagement without compromising the serious goal of reading efficiency, I implemented a gamified ecosystem using Rive for high-performance animations. I made the strategic choice to use an 'ads-for-lives' monetization model restricted only to game levels, keeping the core 'Practice' utility direct and friction-free. This balanced approach ensures that the educational value remains the priority. The architecture uses Firebase for real-time lead collection and user progress tracking, creating a data-informed feedback loop that allows for continuous refinement of the learning algorithm based on actual user behavior.",
         "skills": [
           "Flutter",
           "Rive Animation",
